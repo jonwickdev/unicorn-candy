@@ -1,0 +1,79 @@
+{
+    "theme": "Dark Theme",
+    "archetype": "Archetype 5: Jewel & Luxury (Premium, Depth, Mystery)",
+    "colors": {
+        "background": "#05050A",
+        "surface": "#0E0E14",
+        "surface_hover": "#171721",
+        "text_primary": "#FFFFFF",
+        "text_secondary": "#A1A1AA",
+        "text_muted": "#52525B",
+        "accent_primary": "#9D72FF",
+        "accent_secondary": "#7D52E0",
+        "positive": "#34D399",
+        "positive_bg": "#022C22",
+        "negative": "#F87171",
+        "negative_bg": "#450A0A",
+        "border": "#27272A"
+    },
+    "typography": {
+        "heading_font": "Newsreader",
+        "heading_font_url": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..800&display=swap",
+        "body_font": "Instrument Sans",
+        "body_font_url": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap",
+        "mono_font": "JetBrains Mono",
+        "mono_font_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap",
+        "h1_classes": "font-heading text-4xl sm:text-5xl lg:text-6xl tracking-tighter leading-none text-white",
+        "h2_classes": "font-heading text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-tight text-white",
+        "h3_classes": "font-heading text-xl sm:text-2xl tracking-tight text-white",
+        "body_classes": "font-sans text-base text-gray-300 leading-relaxed",
+        "label_classes": "font-mono text-xs uppercase tracking-[0.15em] text-gray-400 font-medium"
+    },
+    "layout_and_spacing": {
+        "general": "Editorial, minimal, strong typographic hierarchy, generous whitespace, bento-style grids for dashboard panels.",
+        "container_padding": "p-6 sm:p-8",
+        "gap": "gap-6",
+        "border_radius": "rounded-none or max rounded-md (8px)",
+        "borders": "1px solid border-white/10"
+    },
+    "component_guidelines": {
+        "cards": "Flat background (bg-[#0E0E14]), 1px border (border-white/10), no shadow. Dense padding for tabular data, generous padding for editorial blocks.",
+        "buttons": "Flat, sharp edges. Primary CTA: bg-white text-black hover:bg-gray-200. Interactive controls: bg-[#171721] text-white hover:bg-[#27272A].",
+        "mind_map": {
+            "library": "@xyflow/react",
+            "root_node": "bg-[#9D72FF] text-white border border-[#B794FF] p-4 rounded-md shadow-lg shadow-purple-900/20 font-sans font-medium",
+            "branch_node": "bg-[#171721] text-gray-200 border border-white/10 p-3 rounded-md font-sans text-sm",
+            "leaf_node": "bg-[#022C22] text-[#34D399] border border-[#065F46] p-2 rounded-md font-sans text-sm shadow-sm",
+            "edge_color": "#9D72FF",
+            "edge_style": "smoothstep or bezier with stroke-width: 1.5, stroke-opacity: 0.6",
+            "collapse_toggle": "w-4 h-4 rounded-full bg-[#27272A] border border-white/20 text-[10px] flex items-center justify-center text-white cursor-pointer z-10"
+        },
+        "ticker_tape": "h-8 bg-[#05050A] border-b border-white/10 flex items-center font-mono text-xs whitespace-nowrap overflow-hidden text-gray-400",
+        "tables": "Shadcn standard. No background, border-b on header and rows, text-sm, mono for numeric values.",
+        "heatmap": "Grid layout with no gap (or 1px gap). Background color varies between positive_bg and negative_bg based on metric. Text in mono_font."
+    },
+    "interactions": {
+        "hover": "Subtle brightness increase for backgrounds, white text. E.g., hover:bg-white/5.",
+        "focus": "ring-1 ring-[#9D72FF] ring-offset-1 ring-offset-[#05050A] outline-none"
+    },
+    "media": {
+        "image_urls": [
+            {
+                "url": "https://images.unsplash.com/photo-1671488618997-dfab26d9d48e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBmaW5hbmNlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Nzc2MDI4OTN8MA&ixlib=rb-4.1.0&q=85",
+                "category": "abstract_background",
+                "description": "Abstract black and white wave"
+            }
+        ]
+    },
+    "instructions_to_main_agent": [
+        "Load fonts from Google Fonts: Newsreader, Instrument Sans, JetBrains Mono.",
+        "Install required libraries: lucide-react, @xyflow/react, react-fast-marquee, clsx, tailwind-merge.",
+        "In tailwind.config.js, configure the fontFamily to map 'sans' to 'Instrument Sans', 'serif' to 'Newsreader', and 'mono' to 'JetBrains Mono'. Extend the color palette with the provided colors.",
+        "Build the dashboard following a 3-column layout as requested: Left Panel (Active Bills), Center (Money Flow Mind Map), Right Panel (Inspector).",
+        "Hero Editorial Section should use Newsreader for the main headline: 'Follow the money. From a single bill to the markets it moves.'",
+        "Implement the live ticker tape at the top using react-fast-marquee.",
+        "Construct the mind map exactly to specifications: Purple root node, dark grey branches, dark green leaves with curved purple connectors.",
+        "Add 'data-testid' to all interactive components (buttons, nodes, list items, tabs, search).",
+        "Maintain the Steve Jobs/Apple minimalist aesthetic: generous whitespace, high-contrast typography, completely avoiding pure generic colors like standard Tailwind purple/teal. Use the specified hex codes."
+    ]
+}
